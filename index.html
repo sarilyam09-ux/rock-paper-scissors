@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Камень-ножницы-бумага</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game">
+      <h1>Камень-ножницы-бумага</h1>
+      <div class="counter-block">
+        <div class="count count-user">0</div>
+        <span>:</span>
+        <div class="count count-comp">0</div>
+      </div>
+      <div class="figure-container">
+        <div class="user-field">
+          <!--Меню кнопок для нашей комбинации-->
+          <button class="field rock" data-field="r"></button>
+          <button class="field scissors" data-field="s"></button>
+          <button class="field paper" data-field="p"></button>
+        </div>
+        <div class="comp-field">
+          <!--Меню кнопок для выбора комбинации компьютера-->
+          <button class="field rock" data-field="r"></button>
+          <!--r - камень-->
+          <button class="field scissors" data-field="s"></button>
+          <!--s - ножницы-->
+          <button class="field paper" data-field="p"></button>
+          <!--p - бумага-->
+        </div>
+      </div>
+      <h3 class="result">Сделайте выбор</h3>
+      <!--Поле для вывода результата того кто выиграл в данный момент-->
+    </div>
+    <div class="buttons">
+      <button class="play">Играть заново</button>
+      <!--Кнопка для того чтобы начать игру заново-->
+    </div>
+
+    <audio src="#" class="sound"></audio>
+    <!--Для добавления звука в зависимости от проигрыша или выигрыша-->
+    <script src="script.js"></script>
+  </body>
+</html>
